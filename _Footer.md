@@ -1,7 +1,7 @@
 [Website]: https://srnyx.xyz
 [Modrinth]: https://modrinth.com/plugin/erraticexplosions
 [Polymart]: https://polymart.org/resource/3260
-[Spigot]: https://spigotmc.org/resources/107048
+[Spigot]: https://spigotmc.org/resources/107234
 [Bukkit]: https://dev.bukkit.org/projects/erraticexplosions
 
 [discordImg]: https://img.shields.io/discord/674747332440358931.svg?logo=discord&label=Discord&colorB=7289DA
