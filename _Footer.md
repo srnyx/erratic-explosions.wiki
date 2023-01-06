@@ -13,7 +13,7 @@
 [starsImg]: https://img.shields.io/github/stars/srnyx/erratic-explosions?color=ffff00&label=Stars&logo=github&logoColor=ffff00
 [stars]: https://github.com/srnyx/forcefield/stargazers
 
-> © 2022 **[srnyx](https://srnyx.xyz)**  
+> © 2023 **[srnyx](https://srnyx.xyz)**  
 > Thank you for using my plugin
 >
 > **[Modrinth]** | **[Polymart]** | **[Spigot]** | **[Bukkit]**
